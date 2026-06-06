@@ -1,0 +1,21 @@
+============================================================
+           ASSIGNMENT SUBMISSION LINKS REQUIREMENT
+============================================================
+
+* GitHub Repository Link (Frontend + Backend):
+  https://github.com/YOUR_GITHUB_USERNAME/ethara-inventory-system
+
+* Backend Docker Hub Image Link:
+  https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/ethara-backend
+
+* Frontend Hosted URL:
+  https://ethara-inventory-frontend.vercel.app/ (or Netlify/Render)
+
+* Backend API Hosted URL:
+  https://ethara-inventory-backend.onrender.com/ (or Railway/Koyeb)
+
+============================================================
+Note: Please replace the placeholder URLs above with your
+actual deployed and uploaded repository/image/hosting links 
+before submitting your final assignment.
+============================================================

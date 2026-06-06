@@ -1,0 +1,20 @@
+Assessment Overview
+Please follow the Assessment Instructions and build a simplified Inventory & Order Management System for managing products, customers, orders, and inventory tracking.
+
+Develop a Python backend API using FastAPI or Flask.
+
+Create a React frontend to manage products, customers, and orders through a responsive user interface.
+
+Use PostgreSQL for storing product, customer, and order data.
+
+Implement required business rules such as unique product SKUs, unique customer emails, inventory validation, and automatic stock reduction when orders are placed.
+
+Ensure orders cannot be created when product stock is insufficient.
+
+Containerize the application using Docker and configure services with Docker Compose.
+
+Use environment variables for configuration and avoid hardcoded credentials.
+
+Deploy the frontend and backend on free hosting platforms and ensure the application is accessible through public URLs.
+
+Submit the project with GitHub repository link, Docker image link, and live application URLs.
